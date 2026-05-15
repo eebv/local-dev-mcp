@@ -1,0 +1,20 @@
+{
+  "projects": [
+    {
+      "name": "example-local-project",
+      "cwd": "__PROJECT_ROOT__",
+      "start": {
+        "type": "cmd",
+        "file": "scripts\\example-project-start.cmd"
+      },
+      "stop": {
+        "type": "cmd",
+        "file": "scripts\\example-project-stop.cmd"
+      },
+      "status": {
+        "type": "port",
+        "port": 3003
+      }
+    }
+  ]
+}
